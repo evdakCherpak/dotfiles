@@ -1,0 +1,23 @@
+font-family = "MesloLGS Nerd Font"
+font-size = 12
+font-thicken = true
+font-feature = "liga", "calt", "zero"
+font-thicken-strength = 64
+mouse-hide-while-typing = true
+
+theme = "Catppuccin Macchiato"
+cursor-style = block
+cursor-style-blink = true
+
+confirm-close-surface = true
+window-padding-x = 14
+window-padding-y = 14
+window-padding-balance = true
+
+bell-features = no-audio
+scrollback-limit = 150000
+shell-integration = zsh
+
+background-image-opacity = 0.5
+background-blur = false
+

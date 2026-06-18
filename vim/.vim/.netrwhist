@@ -1,0 +1,10 @@
+let g:netrw_dirhistmax  =10
+let g:netrw_dirhistcnt =8
+let g:netrw_dirhist_8='/Users/eblackbu'
+let g:netrw_dirhist_7='/Users/eblackbu/MAI'
+let g:netrw_dirhist_6='/Users/eblackbu/Downloads/Telegram Desktop/bash'
+let g:netrw_dirhist_5='/Users/eblackbu/Downloads/Telegram Desktop'
+let g:netrw_dirhist_4='/Users/eblackbu/Downloads'
+let g:netrw_dirhist_3='/Users/eblackbu/Library/Containers/com.docker.docker/Data/vms/0/data'
+let g:netrw_dirhist_2='/Users/eblackbu/Library/Containers/com.docker.docker/Data/vms/0'
+let g:netrw_dirhist_1='/Users/eblackbu/Library/Containers/com.docker.docker/Data/vms'

@@ -1,0 +1,7 @@
+[init]
+	defaultBranch = main
+[user]
+	name = cherpak
+	email = evdak.cherpak@proton.me
+[pull]
+	ff = only
